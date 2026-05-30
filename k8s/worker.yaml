@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: worker
-          image: rishu272002/ai-task-worker:b519c2d689bd6640b3aa6bf072be81d2797c7512
+          image: rishu272002/ai-task-worker:1dfadbe933d4f85af8f5101cb9ba79d16385e32f
           envFrom:
             - configMapRef:
                 name: app-config
