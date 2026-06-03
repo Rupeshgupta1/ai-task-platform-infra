@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: rishu272002/ai-task-backend:17538a348c52ff0e18ffd66781610d77bdca6ef8
+          image: rishu272002/ai-task-backend:4f1f91ab487bca4a079d8beb835e0caf59681989
           ports:
             - containerPort: 5000
           envFrom:
@@ -57,4 +57,4 @@ spec:
   template:
     spec:
       containers:
-        - image: rishu272002/ai-task-backend:17538a348c52ff0e18ffd66781610d77bdca6ef8
+        - image: rishu272002/ai-task-backend:4f1f91ab487bca4a079d8beb835e0caf59681989
